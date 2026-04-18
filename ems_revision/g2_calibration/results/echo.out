@@ -1,0 +1,41 @@
+
+                  OTIS SOLUTE TRANSPORT MODEL
+                  Version: Python 1.0 (converted from MOD40)
+
+
+          Input Data
+          ----------
+          Clackamas River -- 1992 Rhodamine
+
+          Print Option                              :     2
+          Requested Print Interval              [hr]:   1.00000E-01
+          Integration Time Step                 [hr]:   2.00000E-02
+          Starting Time                         [hr]:   1.00900E+01
+          Ending Time                           [hr]:   1.80000E+01
+          Starting Distance                      [L]:   0.00000E+00
+          Downstream Boundary Condition [mass/L^2-s]:   0.00000E+00
+          Simulation Type  [dynamic or steady-state]:  Dynamic
+
+
+          Number of Reaches  :     2
+
+          Reach Information
+          -----------------
+
+          Reach   Start    End    Start           End
+          No.     Seg.     Seg.   Distance [L]    Distance [L]
+          ----------------------------------------------------
+              1       1     121       0.000        2414.000
+              2     122     261    2414.000        5214.000
+
+          Number of Spatial Segments    :  261
+
+          Number of Solutes:   1
+          Decay Option     :   1
+          Sorption Option  :   0
+
+          Number of Print Locations :   2
+          Interpolation Option      :   0
+
+          Number of Upstream Boundary Conditions:  26
+          Boundary Condition Option             :   3

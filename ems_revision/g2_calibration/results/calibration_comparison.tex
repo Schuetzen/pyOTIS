@@ -1,0 +1,24 @@
+\begin{table}[htbp]
+\centering
+\caption{Calibrated parameter comparison for the Clackamas River rhodamine~WT tracer test (Application~5): Fortran OTIS-P (STARPAC) vs.\ PyOTIS (\texttt{scipy.optimize.least\_squares}).}
+\label{tab:calibration_comparison}
+\begin{tabular}{cl l r r r r}
+\toprule
+Reach & Parameter & Units & Initial & OTIS-P & PyOTIS & Rel.\ Diff.\ (\%) \\
+\midrule
+1 & $D$ & m$^2$/s & $1.99700$ & $1.96123$ & $1.19494$ & $39.07$ \\
+1 & $A$ & m$^2$ & $30.39684$ & $30.39996$ & $30.39018$ & $0.03$ \\
+1 & $A_s$ & m$^2$ & $7.00654$ & $7.02586$ & $7.08333$ & $0.82$ \\
+1 & $\alpha$ & s$^{-1}$ & $2.062516 \times 10^{-4}$ & $2.065615 \times 10^{-4}$ & $2.080045 \times 10^{-4}$ & $0.70$ \\
+\midrule
+2 & $D$ & m$^2$/s & $0.40271$ & $0.40687$ & $0.33470$ & $17.74$ \\
+2 & $A$ & m$^2$ & $48.15150$ & $48.14884$ & $41.49423$ & $13.82$ \\
+2 & $A_s$ & m$^2$ & $14.39927$ & $14.38096$ & $12.38962$ & $13.85$ \\
+2 & $\alpha$ & s$^{-1}$ & $1.668325 \times 10^{-4}$ & $1.666098 \times 10^{-4}$ & $1.650479 \times 10^{-4}$ & $0.94$ \\
+\midrule
+\multicolumn{3}{l}{Residual sum of squares (RSS)} & & & & \\
+1 & RSS & --- & --- & $1.2807$ & $1.3463$ & $5.12$ \\
+2 & RSS & --- & --- & $0.3412$ & $0.3537$ & $3.65$ \\
+\bottomrule
+\end{tabular}
+\end{table}

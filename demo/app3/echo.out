@@ -1,0 +1,40 @@
+
+                  OTIS SOLUTE TRANSPORT MODEL
+                  Version: Python 1.0 (converted from MOD40)
+
+
+          Input Data
+          ----------
+          Sample problem from Runkel (1996)
+
+          Print Option                              :     1
+          Requested Print Interval              [hr]:   4.00000E-02
+          Integration Time Step                 [hr]:   4.00000E-02
+          Starting Time                         [hr]:   0.00000E+00
+          Ending Time                           [hr]:   1.20000E+01
+          Starting Distance                      [L]:   0.00000E+00
+          Downstream Boundary Condition [mass/L^2-s]:   0.00000E+00
+          Simulation Type  [dynamic or steady-state]:  Dynamic
+
+
+          Number of Reaches  :     1
+
+          Reach Information
+          -----------------
+
+          Reach   Start    End    Start           End
+          No.     Seg.     Seg.   Distance [L]    Distance [L]
+          ----------------------------------------------------
+              1       1     220       0.000        2200.000
+
+          Number of Spatial Segments    :  220
+
+          Number of Solutes:   1
+          Decay Option     :   1
+          Sorption Option  :   0
+
+          Number of Print Locations :   2
+          Interpolation Option      :   1
+
+          Number of Upstream Boundary Conditions:   3
+          Boundary Condition Option             :   1

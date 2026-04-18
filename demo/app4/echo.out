@@ -1,0 +1,43 @@
+
+                  OTIS SOLUTE TRANSPORT MODEL
+                  Version: Python 1.0 (converted from MOD40)
+
+
+          Input Data
+          ----------
+          1/7/1992 Huey Creek, Antartica - Lithium Inj.
+
+          Print Option                              :     1
+          Requested Print Interval              [hr]:   1.66667E-02
+          Integration Time Step                 [hr]:   8.33333E-04
+          Starting Time                         [hr]:   1.13000E+01
+          Ending Time                           [hr]:   1.98000E+01
+          Starting Distance                      [L]:   0.00000E+00
+          Downstream Boundary Condition [mass/L^2-s]:   0.00000E+00
+          Simulation Type  [dynamic or steady-state]:  Dynamic
+
+
+          Number of Reaches  :     4
+
+          Reach Information
+          -----------------
+
+          Reach   Start    End    Start           End
+          No.     Seg.     Seg.   Distance [L]    Distance [L]
+          ----------------------------------------------------
+              1       1       9       0.000           9.000
+              2      10     213       9.000         213.000
+              3     214     457     213.000         457.000
+              4     458     650     457.000         650.000
+
+          Number of Spatial Segments    :  650
+
+          Number of Solutes:   1
+          Decay Option     :   0
+          Sorption Option  :   0
+
+          Number of Print Locations :   4
+          Interpolation Option      :   0
+
+          Number of Upstream Boundary Conditions:   3
+          Boundary Condition Option             :   2

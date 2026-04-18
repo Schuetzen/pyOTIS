@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering
+\caption{End-to-end benchmark of PyOTIS and the original Fortran OTIS solver. Times are medians over repeated runs on the same workstation; memory is peak RSS.}
+\label{tab:benchmark_pyotis_fortran}
+\begin{tabular}{lrrrrrrr}
+\toprule
+Case & Seg. & Steps & Work units & Fortran (s) & PyOTIS (s) & RSS F/P (MiB) & Py/For \\
+\midrule
+App. 3 Decay & 220 & 300 & 66,000 & 0.0727 & 0.8003 & 6.4/28.7 & 11.0$\times$ \\
+App. 1 Cl & 669 & 315 & 210,735 & 0.1141 & 1.2905 & 6.6/28.8 & 11.3$\times$ \\
+App. 2 Sr + sorp. & 669 & 315 & 210,735 & 0.1214 & 1.7161 & 6.6/28.8 & 14.1$\times$ \\
+App. 7 Green Cl & 518 & 1,752 & 907,536 & 0.1919 & 10.1569 & 6.5/29.2 & 52.9$\times$ \\
+App. 4 Unsteady & 650 & 10,200 & 6,630,000 & 0.3176 & 57.3280 & 6.6/29.4 & 180.5$\times$ \\
+\bottomrule
+\end{tabular}
+\end{table}

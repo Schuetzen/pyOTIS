@@ -1,0 +1,54 @@
+#################################
+# Parameter File for
+# 1/13 & 14, 1995 Green Creek, Antarctica
+# R.L. Runkel 10/96
+#################################
+1/13/1995 Green Creek, Antartica - Cl Simulations
+ 1            |      PRTOPT
+1.666667e-2   |      PSTEP  [hour]
+4.166667e-3   |      TSTEP  [hour]
+21.30         |      TSTART [hour]
+28.60         |      TFINAL [hour]
+ 0.0          |      XSTART [meters]
+ 0.0          |      DSBOUND [mass/meter^2-second]
+  4           |      NREACH
+#####################################################
+#
+#  Parameter for the 8 reaches
+#
+#NSEG RCHLEN       DISP         AREASTOR     ALPHA
+#    |            |            |            |
+#####################################################
+ 50   50.0        0.1          0.0477       3.46E-5
+176  176.0        0.1          0.3982       1.89E-4
+101  101.0        0.1          0.3851       2.72E-4
+191  191.0        0.1          0.0697       1.14E-4
+#####################################################
+#
+# Number of Solutes and flags for decay and sorption
+#
+# NSOLUTE (col.1-5) IDECAY(col.6-10) ISORB(col.11-15)
+#
+#    |    | 
+##################################################### 
+1    0    0
+######################
+#  Print Information
+######################
+4    0              NPRINT (col.1-5)  IOPT (col.6-10)
+ 50.0
+226.0
+327.0
+497.0
+#####################################################
+#  Boundary Conditions
+#
+#            |            |            |
+#####################################################
+3    2              NBOUND (col.1-5)  IBOUND (col.6-10)
+ 21.00       0.0                           USTIME,
+ 21.33       0.17088                       USCONC(for i=1,NSOLUTE)
+ 23.50       0.0                           for I = 1, NBOUND
+
+
+

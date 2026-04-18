@@ -1,0 +1,18 @@
+\begin{table}[htbp]
+\centering
+\caption{Worked example of the $\alpha = (S_I/V_m)\,K_\text{eff}$ decomposition (Eq.~\ref{eq:alpha_general}) applied to the five sub-reaches of Application~1 (Uvas Creek, \citealt{Bencala1983}).  The Lev\^{e}que closure uses a single sub-grid diffusivity $D_n = 1.13e-07$~m$^{2}$\,s$^{-1}$ fitted on reach~3, and \emph{predicts} the calibrated $\alpha$ on the remaining reaches with order-of-magnitude accuracy.  Closures: top width $B=2.5$~m, bed slope $S_b=0.012$, $P_I = 2\sqrt{A_s}$, $\gamma_I = 2u/B$, $L_I = A_s/B$.}
+\label{tab:alpha_decomposition}
+\small
+\begin{tabular}{@{}cccccccc@{}}
+\toprule
+Reach & $A$ & $A_s$ & $\alpha_\mathrm{calib}$ & $K_\mathrm{eff}^\mathrm{calib}$ & $K_\mathrm{eff}^\mathrm{Lev}$ & $\alpha_\mathrm{Lev}$ & $\alpha_\mathrm{Lev}/\alpha_\mathrm{calib}$ \\
+ & (m$^2$) & (m$^2$) & (s$^{-1}$) & (m\,s$^{-1}$) & (m\,s$^{-1}$) & (s$^{-1}$) & (-) \\
+\midrule
+1 & 0.30 & 0.05 & 0 (n/a) & --- & 9.46e-06 & 1.41e-05 & --- \\
+2 & 0.42 & 0.05 & 0 (n/a) & --- & 8.46e-06 & 9.01e-06 & --- \\
+3 & 0.36 & 0.36 & 3.00e-05 & 9.00e-06 & 9.00e-06 & 3.00e-05 & 1.00 \\
+4 & 0.41 & 0.41 & 1.00e-05 & 3.20e-06 & 8.74e-06 & 2.73e-05 & 2.73 \\
+5 & 0.52 & 1.56 & 4.50e-05 & 9.37e-06 & 7.57e-06 & 3.64e-05 & 0.81 \\
+\bottomrule
+\end{tabular}
+\end{table}

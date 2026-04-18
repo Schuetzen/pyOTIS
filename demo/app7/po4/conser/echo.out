@@ -1,0 +1,2227 @@
+
+                  OTIS SOLUTE TRANSPORT MODEL
+                  Version: Python 1.0 (converted from MOD40)
+
+
+          Input Data
+          ----------
+          1/13/1995 Green Creek, Antartica - Cl Simulations
+
+          Print Option                              :     1
+          Requested Print Interval              [hr]:   1.66667E-02
+          Integration Time Step                 [hr]:   4.16667E-03
+          Starting Time                         [hr]:   2.13000E+01
+          Ending Time                           [hr]:   2.86000E+01
+          Starting Distance                      [L]:   0.00000E+00
+          Downstream Boundary Condition [mass/L^2-s]:   0.00000E+00
+          Simulation Type  [dynamic or steady-state]:  Dynamic
+
+
+          Number of Reaches  :     4
+
+          Reach Information
+          -----------------
+
+          Reach   Start    End    Start           End
+          No.     Seg.     Seg.   Distance [L]    Distance [L]
+          ----------------------------------------------------
+              1       1      50       0.000          50.000
+              2      51     226      50.000         226.000
+              3     227     327     226.000         327.000
+              4     328     518     327.000         518.000
+
+          Number of Spatial Segments    :  518
+
+          Number of Solutes:   1
+          Decay Option     :   0
+          Sorption Option  :   0
+
+          Number of Print Locations :   4
+          Interpolation Option      :   0
+
+          Number of Upstream Boundary Conditions:   3
+          Boundary Condition Option             :   2
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.13300E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.13292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.25833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.25792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.26000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.25958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.26167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.26125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.26333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.26292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.26500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.26458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.26667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.26625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.26833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.26792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.27000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.26958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.27167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.27125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.27333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.27292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.27500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.27458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.27667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.27625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.27833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.27792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.28000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.27958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.28167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.28125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.28333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.28292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.28500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.28458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.28667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.28625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.28833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.28792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.29000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.28958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.29167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.29125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.29333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.29292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.29500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.29458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.29667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.29625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.29833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.29792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.30000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.29958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.30167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.30125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.30333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.30292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.30500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.30458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.30667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.30625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.30833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.30792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.31000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.30958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.31167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.31125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.31333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.31292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.31500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.31458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.31667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.31625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.31833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.31792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.32000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.31958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.32167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.32125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.32333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.32292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.32500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.32458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.32667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.32625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.32833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.32792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.33000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.32958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.33167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.33125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.33333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.33292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.33500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.33458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.33667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.33625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.33833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.33792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.34000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.33958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.34167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.34125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.34333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.34292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.34500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.34458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.34667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.34625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.34833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.34792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.35000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.34958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.35167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.35125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.35333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.35292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.35500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.35458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.35667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.35625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.35833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.35792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.36000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.35958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.36167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.36125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.36333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.36292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.36500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.36458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.36667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.36625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.36833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.36792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.37000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.36958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.37167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.37125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.37333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.37292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.37500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.37458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.37667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.37625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.37833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.37792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.38000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.37958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.38167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.38125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.38333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.38292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.38500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.38458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.38667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.38625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.38833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.38792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.39000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.38958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.39167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.39125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.39333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.39292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.39500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.39458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.39667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.39625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.39833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.39792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.40000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.39958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.40167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.40125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.40333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.40292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.40500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.40458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.40667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.40625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.40833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.40792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.41000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.40958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.41167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.41125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.41333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.41292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.41500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.41458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.41667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.41625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.41833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.41792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.42000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.41958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.42167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.42125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.42333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.42292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.42500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.42458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.42667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.42625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.42833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.42792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.43000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.42958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.43167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.43125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.43333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.43292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.43500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.43458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.43667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.43625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.43833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.43792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.44000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.43958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.44167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.44125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.44333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.44292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.44500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.44458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.44667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.44625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.44833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.44792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.45000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.44958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.45167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.45125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.45333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.45292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.45500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.45458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.45667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.45625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.45833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.45792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.46000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.45958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.46167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.46125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.46333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.46292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.46500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.46458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.46667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.46625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.46833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.46792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.47000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.46958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.47167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.47125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.47333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.47292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.47500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.47458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.47667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.47625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.47833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.47792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.48000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.47958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.48167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.48125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.48333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.48292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.48500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.48458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.48667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.48625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.48833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.48792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.49000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.48958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.49167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.49125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.49333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.49292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.49500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.49458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.49667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.49625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.49833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.49792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.50000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.49958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.50167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.50125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.50333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.50292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.50500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.50458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.50667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.50625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.50833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.50792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.51000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.50958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.51167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.51125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.51333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.51292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.51500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.51458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.51667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.51625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.51833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.51792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.52000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.51958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.52167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.52125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.52333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.52292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.52500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.52458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.52667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.52625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.52833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.52792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.53000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.52958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.53167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.53125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.53333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.53292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.53500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.53458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.53667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.53625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.53833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.53792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.54000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.53958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.54167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.54125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.54333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.54292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.54500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.54458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.54667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.54625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.54833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.54792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.55000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.54958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.55167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.55125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.55333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.55292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.55500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.55458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.55667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.55625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.55833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.55792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.56000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.55958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.56167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.56125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.56333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.56292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.56500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.56458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.56667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.56625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.56833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.56792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.57000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.56958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.57167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.57125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.57333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.57292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.57500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.57458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.57667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.57625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.57833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.57792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.58000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.57958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.58167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.58125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.58333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.58292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.58500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.58458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.58667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.58625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.58833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.58792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.59000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.58958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.59167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.59125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.59333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.59292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.59500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.59458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.59667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.59625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.59833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.59792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.60000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.59958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.60167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.60125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.60333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.60292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.60500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.60458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.60667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.60625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.60833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.60792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.61000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.60958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.61167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.61125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.61333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.61292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.61500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.61458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.61667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.61625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.61833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.61792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.62000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.61958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.62167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.62125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.62333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.62292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.62500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.62458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.62667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.62625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.62833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.62792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.63000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.62958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.63167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.63125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.63333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.63292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.63500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.63458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.63667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.63625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.63833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.63792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.64000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.63958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.64167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.64125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.64333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.64292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.64500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.64458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.64667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.64625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.64833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.64792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.65000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.64958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.65167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.65125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.65333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.65292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.65500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.65458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.65667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.65625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.65833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.65792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.66000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.65958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.66167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.66125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.66333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.66292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.66500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.66458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.66667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.66625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.66833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.66792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.67000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.66958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.67167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.67125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.67333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.67292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.67500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.67458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.67667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.67625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.67833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.67792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.68000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.67958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.68167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.68125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.68333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.68292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.68500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.68458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.68667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.68625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.68833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.68792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.69000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.68958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.69167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.69125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.69333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.69292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.69500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.69458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.69667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.69625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.69833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.69792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.70000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.69958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.70167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.70125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.70333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.70292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.70500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.70458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.70667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.70625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.70833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.70792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.71000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.70958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.71167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.71125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.71333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.71292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.71500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.71458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.71667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.71625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.71833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.71792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.72000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.71958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.72167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.72125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.72333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.72292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.72500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.72458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.72667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.72625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.72833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.72792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.73000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.72958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.73167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.73125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.73333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.73292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.73500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.73458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.73667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.73625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.73833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.73792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.74000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.73958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.74167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.74125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.74333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.74292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.74500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.74458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.74667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.74625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.74833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.74792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.75000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.74958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.75167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.75125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.75333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.75292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.75500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.75458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.75667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.75625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.75833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.75792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.76000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.75958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.76167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.76125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.76333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.76292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.76500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.76458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.76667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.76625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.76833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.76792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.77000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.76958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.77167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.77125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.77333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.77292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.77500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.77458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.77667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.77625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.77833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.77792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.78000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.77958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.78167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.78125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.78333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.78292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.78500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.78458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.78667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.78625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.78833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.78792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.79000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.78958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.79167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.79125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.79333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.79292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.79500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.79458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.79667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.79625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.79833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.79792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.80000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.79958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.80167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.80125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.80333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.80292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.80500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.80458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.80667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.80625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.80833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.80792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.81000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.80958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.81167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.81125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.81333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.81292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.81500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.81458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.81667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.81625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.81833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.81792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.82000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.81958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.82167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.82125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.82333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.82292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.82500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.82458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.82667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.82625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.82833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.82792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.83000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.82958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.83167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.83125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.83333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.83292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.83500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.83458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.83667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.83625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.83833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.83792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.84000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.83958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.84167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.84125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.84333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.84292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.84500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.84458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.84667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.84625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.84833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.84792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.85000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.84958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.85167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.85125E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.85333E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.85292E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.85500E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.85458E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.85667E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.85625E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.85833E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.85792E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.86000E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.85958E+01 hours.
+
+          WARNING:
+          Your request to change the boundary condition or
+          the flow variables at 2.86167E+01 hours can not
+          be met because it is not aligned with the time
+          step.  The requested change is effective at 2.86125E+01 hours.

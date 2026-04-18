@@ -1,0 +1,31 @@
+  OTIS-P Parameter Estimation (Python)
+  =====================================
+
+
+     OTIS-P output for Reach #  1
+     ========================================
+     Number of observations: 27
+     Number of free parameters: 4
+     Cost function: 7.563119E-01
+     Number of function evaluations: 2
+     Optimality (gradient norm): 2.969020E+07
+     Status: `xtol` termination condition is satisfied.
+
+               Dispersion =   1.99700E+00
+             X-sect. Area =   3.03968E+01
+        Storage Zone Area =   7.00654E+00
+             Storage Rate =   2.06252E-04
+
+     OTIS-P output for Reach #  2
+     ========================================
+     Number of observations: 18
+     Number of free parameters: 4
+     Cost function: 2.478171E+00
+     Number of function evaluations: 8
+     Optimality (gradient norm): 2.835615E+00
+     Status: `ftol` termination condition is satisfied.
+
+               Dispersion =   2.13101E+00
+             X-sect. Area =   4.28428E+01
+        Storage Zone Area =   1.53497E+01
+             Storage Rate =   1.45140E-04

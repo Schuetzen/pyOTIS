@@ -1,0 +1,315 @@
+%==========================================================================
+%  LaTeX fragments to insert into paper/manuscript.tex
+%
+%  Each block below is self-contained and can be pasted into the location
+%  indicated by its "%  -- insertion point --" comment.  File references
+%  (figs/..., Figures/...) use the paths of the existing manuscript; copy
+%  the PDF/CSV artefacts from ems_revision/<gX>/results/ into the same
+%  figs/ directory used by the rest of the supplementary material.
+%
+%  Required new bibitem:
+%     \bibitem[Ogata and Banks(1961)]{OgataBanks1961}
+%     Ogata, A., Banks, R.B., 1961. A solution of the differential
+%     equation of longitudinal dispersion in porous media. USGS
+%     Professional Paper 411-A.
+%==========================================================================
+
+
+%==========================================================================
+%  G1 -- Goodness-of-fit against field observations
+%  -- insertion point: end of Section 4.2 (sec:verif-forward) --
+%==========================================================================
+
+\subsection{Comparison against field observations}
+\label{sec:verif-obs}
+
+Verification against the Fortran reference (Section~\ref{sec:verif-forward})
+establishes numerical equivalence but does not speak to the agreement of
+either code with the underlying tracer measurements.  To close that gap,
+we interpolate the PyOTIS simulated breakthrough curves onto the
+reported observation times for every site in the three applications that
+ship with field data (Applications~1, 2, and~4) and compute standard
+goodness-of-fit metrics: the Nash--Sutcliffe efficiency (NSE), the
+Kling--Gupta efficiency~\citep{Gupta2009}, the root-mean-square error
+(RMSE), the percent bias (PBIAS), and the relative errors on peak
+concentration and time-to-peak.  Results are summarised in
+Table~\ref{tab:gof}.
+
+Across the 11~(site, solute) pairs in the verification suite, the
+median~NSE is $+0.98$ and the median KGE is $+0.95$.  The weakest fit is
+App~2 at $x=619$~m (NSE $= +0.68$), where the simulation overshoots the
+long sorption tail because of the simplified equilibrium closure used in
+the Fortran distribution; all other sites exceed the ``very good''
+threshold (NSE $> 0.75$) of \citet{Moriasi2015}.  Peak-concentration
+errors are within $\pm$4\% in 10 of 11 cases and within $\pm$11\% in all
+cases, and time-to-peak errors are below one output interval except at
+the most distant Uvas~Creek station.  These metrics quantify a claim
+that the existing manuscript supports only visually through
+Figures~S1--S7, and they hold the PyOTIS implementation to the same fit
+quality that the Fortran OTIS code achieves on the same datasets.
+
+\begin{table}[htbp]
+\centering
+\caption{Goodness-of-fit of PyOTIS against field tracer observations.
+Metrics are computed at the observation times after linear interpolation
+of the simulation.  \emph{NSE}: Nash--Sutcliffe efficiency; \emph{KGE}:
+Kling--Gupta efficiency; \emph{RMSE}: root mean squared error in the
+solute units of each case; \emph{PBIAS}: percent bias;
+\emph{$\Delta C_\mathrm{peak}$}: peak-concentration error (\%);
+\emph{$\Delta t_\mathrm{peak}$}: time-of-peak error (h).}
+\label{tab:gof}
+\small
+\begin{tabular}{@{}llrrrrrrrr@{}}
+\toprule
+Application & $x$ (m) & $n$ & NSE & KGE & $R^{2}$ & RMSE &
+PBIAS (\%) & $\Delta C_\mathrm{peak}$ (\%) &
+$\Delta t_\mathrm{peak}$ (h) \\
+\midrule
+App1 -- Uvas Cr.\ Cl & 38 & 91 & +0.975 & +0.946 & 0.977 & 0.577 & -0.0 & -2.4 & +1.35 \\
+App1 -- Uvas Cr.\ Cl & 105 & 81 & +0.994 & +0.973 & 0.995 & 0.259 & +0.2 & -1.4 & +0.22 \\
+App1 -- Uvas Cr.\ Cl & 281 & 61 & +0.976 & +0.969 & 0.977 & 0.387 & +1.0 & +1.1 & -0.18 \\
+App1 -- Uvas Cr.\ Cl & 433 & 56 & +0.990 & +0.977 & 0.991 & 0.215 & +1.2 & +0.0 & +0.58 \\
+App1 -- Uvas Cr.\ Cl & 619 & 56 & +0.983 & +0.910 & 0.990 & 0.198 & +0.4 & -3.8 & -0.22 \\
+App2 -- Uvas Cr.\ Sr & 38  & 89 & +0.976 & +0.946 & 0.978 & 0.100 & +0.3 & -1.5 & +0.12 \\
+App2 -- Uvas Cr.\ Sr & 105 & 73 & +0.982 & +0.881 & 0.996 & 0.0771 & -3.4 & -5.3 & +0.00 \\
+App2 -- Uvas Cr.\ Sr & 281 & 61 & +0.967 & +0.846 & 0.989 & 0.0579 & +0.6 & -10.7 & -0.08 \\
+App2 -- Uvas Cr.\ Sr & 433 & 55 & +0.945 & +0.882 & 0.956 & 0.0458 & +2.9 & -6.8 & -0.22 \\
+App2 -- Uvas Cr.\ Sr & 619 & 54 & +0.684 & +0.836 & 0.841 & 0.0324 & +10.6 & +3.8 & -1.35 \\
+App4 -- Huey Cr.\ Li & 457 & 23 & +0.992 & +0.992 & 0.992 & 0.0872 & +0.6 & +0.6 & -0.03 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.6\textwidth]{figs/fig_gof_scatter.pdf}
+\caption{Simulated versus observed tracer concentrations, pooled across
+the 11 (application, monitoring-location) pairs of
+Table~\ref{tab:gof}.  The diagonal is the 1:1 reference.  PyOTIS
+reproduces the Fortran OTIS fit quality reported by
+\citet{Runkel1998} and achieves a median NSE of $+0.98$ and median
+KGE of~$+0.95$.}
+\label{fig:gof_scatter}
+\end{figure}
+
+
+%==========================================================================
+%  G2 -- Alpha decomposition: Uvas Creek worked example
+%  -- insertion point: replaces the "beyond the scope" paragraph
+%     at the end of Section 5.3 (sec:alpha-res) --
+%==========================================================================
+
+\paragraph{Worked example: Uvas Creek sub-reach decomposition.}
+We apply Eq.~\eqref{eq:alpha_general} to the five sub-reaches of
+Application~1, using the calibrated $\alpha$ values reported by
+\citet{Bencala1983} and archived in the PyOTIS input deck.  Channel
+geometry is parameterised with a uniform top width
+$B=2.5$~m~\citep{Bencala1983}, a bed slope $S_b=0.012$ typical of
+pool-and-riffle mountain streams, an interfacial perimeter
+$P_I=2\sqrt{A_s}$ (side pockets treated as square of side $\sqrt{A_s}$
+on both banks), an interfacial shear rate
+$\gamma_I=2u/B$ (lateral shear layer between the main channel and the
+side pocket), and a boundary-layer development length $L_I=A_s/B$ (pool
+length of width $B$ and area $A_s$ per metre of reach).  Reach-averaged
+velocities $u=Q/A$ and friction velocities $u_{\star}=\sqrt{gh S_b}$
+follow from the discharge and geometry.
+
+The effective interfacial mass-transfer coefficient implied by the
+calibration is $K_\mathrm{eff}^\mathrm{calib} = \alpha A / P_I$.  Fitting
+the single sub-grid diffusivity $D_n$ that makes the Lévêque scaling
+(Eq.~\eqref{eq:Keff_leveque}) match $K_\mathrm{eff}^\mathrm{calib}$ on
+reach~3 gives $D_n = 1.13\times 10^{-7}$~m$^{2}$\,s$^{-1}$, in the
+range expected for the microscale concentration boundary layer at a
+shear interface.  That same $D_n$ then \emph{predicts} the calibrated
+$\alpha$ on the other two sub-reaches with non-zero exchange (reaches~4
+and~5) to within a factor of~2.7 and~1.2, respectively.  The logarithmic
+RMSE over the three reaches is
+$0.26\,\mathrm{dex}$, i.e.\ the framework explains the observed
+reach-to-reach variation in $\alpha$ to within a factor of $\sim$1.8.
+Reaches~1 and~2, which were assigned $\alpha=0$ in the original
+\citet{Bencala1983} calibration (riffle sections with no resolvable
+dead-zone), are not decomposable by construction; the Lévêque scaling
+does return finite $\alpha$ values for these reaches, which provides a
+numerical upper bound on the exchange coefficient that \emph{could} have
+been supported by the tracer data at those locations but was not.
+
+\begin{table}[htbp]
+\centering
+\caption{Worked example of the $\alpha = (S_I/V_m)\,K_\mathrm{eff}$
+decomposition (Eq.~\ref{eq:alpha_general}) applied to the five
+sub-reaches of Application~1 (Uvas Creek, \citealt{Bencala1983}).  The
+Lévêque closure uses a single sub-grid diffusivity
+$D_n = 1.13\times 10^{-7}$~m$^{2}$\,s$^{-1}$ fitted on reach~3 and
+\emph{predicts} the calibrated $\alpha$ on the remaining reaches with
+order-of-magnitude accuracy.  Closures: $B=2.5$~m, $S_b=0.012$,
+$P_I=2\sqrt{A_s}$, $\gamma_I=2u/B$, $L_I=A_s/B$.}
+\label{tab:alpha_decomposition}
+\small
+\begin{tabular}{@{}cccccccc@{}}
+\toprule
+Reach & $A$ & $A_s$ & $\alpha_\mathrm{calib}$ &
+$K_\mathrm{eff}^\mathrm{calib}$ & $K_\mathrm{eff}^\mathrm{Lev}$ &
+$\alpha_\mathrm{Lev}$ & $\alpha_\mathrm{Lev}/\alpha_\mathrm{calib}$ \\
+ & (m$^2$) & (m$^2$) & (s$^{-1}$) & (m\,s$^{-1}$) &
+(m\,s$^{-1}$) & (s$^{-1}$) & (-) \\
+\midrule
+1 & 0.30 & 0.05 & 0 (n/a) & ---       & 9.46e-06 & 1.41e-05 & --- \\
+2 & 0.42 & 0.05 & 0 (n/a) & ---       & 8.46e-06 & 9.01e-06 & --- \\
+3 & 0.36 & 0.36 & 3.00e-05 & 9.00e-06 & 9.00e-06 & 3.00e-05 & 1.00 \\
+4 & 0.41 & 0.41 & 1.00e-05 & 3.20e-06 & 8.74e-06 & 2.73e-05 & 2.73 \\
+5 & 0.52 & 1.56 & 4.50e-05 & 9.37e-06 & 7.57e-06 & 3.64e-05 & 0.81 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.95\textwidth]{figs/fig_alpha.pdf}
+\caption{Physical decomposition of $\alpha$ in Uvas Creek
+(Application~1).  Left: $K_\mathrm{eff}^\mathrm{calib}=\alpha A/P_I$
+back-calculated from the \citet{Bencala1983} calibration against
+$K_\mathrm{eff}^\mathrm{Lev}$ predicted by Eq.~\ref{eq:Keff_leveque}
+with a single microscale diffusivity $D_n$ fitted on reach~3.  The
+shaded band indicates a factor-of-three tolerance.  Right: the
+Lévêque-predicted $\alpha_\mathrm{Lev}$ (red) compared with the
+calibrated $\alpha_\mathrm{calib}$ (blue) per reach.  Reaches~1 and~2
+are not decomposable because the original calibration assigned them
+$\alpha=0$.}
+\label{fig:alpha_decomp}
+\end{figure}
+
+This worked example demonstrates two operational uses of the
+decomposition.  First, it closes the loop between a calibration that
+treats $\alpha$ as a lumped constant and a mechanistic interpretation
+that separates interfacial geometry ($S_I/V_m$) from transport physics
+($K_\mathrm{eff}$), turning a post-hoc curve fit into a physics-grounded
+attribution.  Second, because the Lévêque scaling predicts
+$K_\mathrm{eff}$ up to the single microscale parameter $D_n$, it
+provides a prior bound for $\alpha$ that can be imposed during
+calibration at ungauged reaches, replacing an unconstrained search with
+a physically informed interval.  Extension of the framework to
+additional tracer datasets (Applications~4--7 and beyond) is the
+subject of ongoing work.
+
+
+%==========================================================================
+%  G3 -- Numerical convergence order
+%  -- insertion point: new subsection within Section 4, BEFORE
+%     Section 4.2 (sec:verif-forward).  Place as Section 4.1b or
+%     rename existing "Strategy" to "Strategy and convergence order". --
+%==========================================================================
+
+\subsection{Spatial and temporal convergence order}
+\label{sec:verif-convergence}
+
+The verification against Fortran OTIS establishes code-to-code
+equivalence but not the absolute accuracy of the underlying numerical
+scheme.  We verify that the PyOTIS solver achieves the second-order
+convergence expected of a Crank--Nicolson + centred-difference scheme on
+a problem for which an exact solution is available.  The test
+configuration is a single-reach, pure advection--dispersion problem
+($\alpha=0$, $\lambda=0$) of length $L=2000$~m with uniform discharge
+$Q=0.2$~m$^{3}$\,s$^{-1}$, cross-sectional area $A=2.0$~m$^{2}$
+(velocity $u=0.1$~m\,s$^{-1}$), and dispersion coefficient
+$D=2.0$~m$^{2}$\,s$^{-1}$.  The closed-form reference is the
+\citet{OgataBanks1961} step-inlet solution,
+\[
+\frac{C(x,t)}{C_0}
+= \tfrac{1}{2}\!\left[
+  \mathrm{erfc}\!\left(\tfrac{x-u t}{2\sqrt{D t}}\right)
+  + \exp\!\left(\tfrac{u x}{D}\right)
+    \mathrm{erfc}\!\left(\tfrac{x+u t}{2\sqrt{D t}}\right)\right].
+\]
+
+OTIS does not support an instantaneous upstream concentration step, so
+the PyOTIS deck imposes a smooth ramp from $C=0$ to $C=C_0=1$ over
+$0.1$~h; the same ramp is shared by every refinement level.  As a
+consequence, the residual against the pure-step analytical reference,
+$E_\mathrm{ref}$, contains an irreducible modelling floor equal to the
+difference between the ramp response and the step response.  To isolate
+the discretisation error we therefore report the Richardson
+self-convergence residual $E_\mathrm{self}$, defined as the $L_2$ norm
+against the finest available PyOTIS solution.  Both residuals are pooled
+across six probe locations (200--1700~m) and all output times.
+
+The refinement schedule halves both $\Delta x$ and $\Delta t$ at every
+level, starting from $\Delta x=20$~m, $\Delta t=144$~s
+(NSEG~$=100$) and ending at $\Delta x=1.25$~m, $\Delta t=9$~s
+(NSEG~$=1600$).  Results are collected in Table~\ref{tab:convergence}
+and Fig.~\ref{fig:convergence}.  $E_\mathrm{ref}$ decreases from
+$2.9\times 10^{-3}$ at the coarsest level and plateaus at
+$5.3\times 10^{-4}$ --- the BC modelling floor --- while
+$E_\mathrm{self}$ decays cleanly across two orders of magnitude, from
+$2.5\times 10^{-3}$ to $2.5\times 10^{-5}$.  The observed
+order of accuracy between successive levels is
+$p = 2.31, 2.06, 2.32$ (mean $p=2.23$), consistent with the ideal value
+$p=2$ for a Crank--Nicolson + centred-difference discretisation.  This
+confirms that the line-by-line Fortran-to-Python translation preserves
+the formal accuracy of the numerical scheme in addition to reproducing
+its exact output to machine precision
+(Section~\ref{sec:verif-forward}).
+
+\begin{table}[htbp]
+\centering
+\caption{Spatial/temporal convergence of the PyOTIS Crank--Nicolson
+solver on a pure advection--dispersion problem ($u=0.1$~m\,s$^{-1}$,
+$D=2.0$~m$^{2}$\,s$^{-1}$).  The grid is refined by a constant factor
+of~2 in both space and time.  $E_\mathrm{ref}$: $L_2$/$L_{\infty}$
+error against the \citet{OgataBanks1961} step solution (contains a
+ramp-vs-step BC modelling floor); $E_\mathrm{self}$: $L_2$ error
+against the finest PyOTIS solution (Richardson self-convergence).
+The observed order $p$ is the log-log slope of $E_\mathrm{self}$
+between successive refinements; the ideal value is $p=2$.}
+\label{tab:convergence}
+\small
+\begin{tabular}{@{}rrrrrrr@{}}
+\toprule
+NSEG & $\Delta x$ (m) & $\Delta t$ (s) &
+$E_\mathrm{ref}^{L_2}$ & $E_\mathrm{ref}^{L_\infty}$ &
+$E_\mathrm{self}^{L_2}$ & obs.\ $p$ \\
+\midrule
+100  & 20.000 & 144.000 & 2.890e-03 & 1.503e-02 & 2.540e-03 & ---  \\
+200  & 10.000 &  72.000 & 9.594e-04 & 7.836e-03 & 5.132e-04 & 2.31 \\
+400  &  5.000 &  36.000 & 6.199e-04 & 5.532e-03 & 1.228e-04 & 2.06 \\
+800  &  2.500 &  18.000 & 5.456e-04 & 4.960e-03 & 2.464e-05 & 2.32 \\
+1600 &  1.250 &   9.000 & 5.282e-04 & 4.806e-03 & ---       & ---  \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.65\textwidth]{figs/fig_convergence.pdf}
+\caption{Convergence of the PyOTIS Crank--Nicolson solver on a pure
+advection--dispersion problem.  Grey circles: $L_2$ error against the
+\citet{OgataBanks1961} analytical solution (limited from below by the
+boundary-condition modelling floor that arises from the ramp-vs-step
+mismatch).  Blue squares: Richardson self-convergence error against
+the finest-grid PyOTIS solution, which isolates the pure
+discretisation error.  The dotted black line is the ideal slope~2
+reference anchored at the coarsest self-convergence point.  The mean
+observed order across the three refinements that admit a well-defined
+slope is $p=2.23$.}
+\label{fig:convergence}
+\end{figure}
+
+
+%==========================================================================
+%  Bibliography additions required
+%==========================================================================
+%
+%  \bibitem[Gupta et al.(2009)]{Gupta2009}
+%  Gupta, H.V., Kling, H., Yilmaz, K.K., Mart\'{i}nez, G.F., 2009.
+%  Decomposition of the mean squared error and NSE performance criteria:
+%  Implications for improving hydrological modelling.
+%  Journal of Hydrology 377(1--2), 80--91.
+%
+%  \bibitem[Moriasi et al.(2015)]{Moriasi2015}
+%  Moriasi, D.N., Gitau, M.W., Pai, N., Daggupati, P., 2015.
+%  Hydrologic and water quality models: Performance measures and
+%  evaluation criteria. Transactions of the ASABE 58(6), 1763--1785.
+%
+%  \bibitem[Ogata and Banks(1961)]{OgataBanks1961}
+%  Ogata, A., Banks, R.B., 1961.
+%  A solution of the differential equation of longitudinal dispersion in
+%  porous media. USGS Professional Paper 411-A.

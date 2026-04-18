@@ -1,0 +1,44 @@
+
+                  OTIS SOLUTE TRANSPORT MODEL
+                  Version: Python 1.0 (converted from MOD40)
+
+
+          Input Data
+          ----------
+          Bencala & Walters, Uvas Creek Chloride
+
+          Print Option                              :     2
+          Requested Print Interval              [hr]:   1.00000E-01
+          Integration Time Step                 [hr]:   5.00000E-02
+          Starting Time                         [hr]:   8.25000E+00
+          Ending Time                           [hr]:   2.40000E+01
+          Starting Distance                      [L]:   0.00000E+00
+          Downstream Boundary Condition [mass/L^2-s]:   0.00000E+00
+          Simulation Type  [dynamic or steady-state]:  Dynamic
+
+
+          Number of Reaches  :     5
+
+          Reach Information
+          -----------------
+
+          Reach   Start    End    Start           End
+          No.     Seg.     Seg.   Distance [L]    Distance [L]
+          ----------------------------------------------------
+              1       1      38       0.000          38.000
+              2      39     105      38.000         105.000
+              3     106     281     105.000         281.000
+              4     282     433     281.000         433.000
+              5     434     669     433.000         669.000
+
+          Number of Spatial Segments    :  669
+
+          Number of Solutes:   1
+          Decay Option     :   0
+          Sorption Option  :   0
+
+          Number of Print Locations :   5
+          Interpolation Option      :   0
+
+          Number of Upstream Boundary Conditions:   3
+          Boundary Condition Option             :   1
