@@ -1,0 +1,29 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.coverage
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+*.out
+echo.out
+params.out
+star.out
+solute.out
+.ipynb_checkpoints/
+_build/
+.DS_Store
+
+# Manuscript sources — not part of the software release
+paper/
+
+# Built Sphinx HTML (keep docs/source and docs/images)
+docs/build/
+
+# Internal working notes (not for the public repository)
+PUBLICATION_READINESS.md
+REVISION_NOTES.md
+PYTHON_WORK.md

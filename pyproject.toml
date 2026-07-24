@@ -1,0 +1,80 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pyotis"
+version = "2.0.0"
+description = "Modular Python framework for one-dimensional stream solute transport with transient storage (OTIS / OTIS-P / E-OTIS)."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+    { name = "Xuchen Ying" },
+    { name = "Binbin Wang", email = "wangbinb@missouri.edu" },
+]
+keywords = [
+    "hydrology",
+    "solute transport",
+    "transient storage",
+    "OTIS",
+    "stream tracer",
+    "advection-dispersion",
+    "water quality",
+    "QUAL2E",
+    "parameter estimation",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Scientific/Engineering :: Hydrology",
+]
+dependencies = [
+    "numpy>=1.21",
+    "scipy>=1.7",
+]
+
+[project.optional-dependencies]
+data = ["pandas>=1.3"]
+plot = ["matplotlib>=3.4"]
+yaml = ["PyYAML>=5.4"]
+gui = ["streamlit>=1.20", "pandas>=1.3", "matplotlib>=3.4"]
+sensitivity = ["SALib>=1.4,<1.5"]
+test = ["pytest>=7.0", "pytest-cov>=4.0", "PyYAML>=5.4", "pandas>=1.3"]
+docs = ["sphinx>=6.0", "sphinx-rtd-theme>=1.2", "myst-parser>=1.0"]
+all = [
+    "pandas>=1.3", "matplotlib>=3.4", "PyYAML>=5.4",
+    "streamlit>=1.20", "SALib>=1.4,<1.5",
+]
+
+[project.urls]
+Homepage = "https://github.com/Schuetzen/pyOTIS"
+Documentation = "https://github.com/Schuetzen/pyOTIS"
+Repository = "https://github.com/Schuetzen/pyOTIS"
+Issues = "https://github.com/Schuetzen/pyOTIS/issues"
+
+[project.scripts]
+pyotis-run = "pyotis.otis:main"
+pyotis-calibrate = "pyotis.otisp:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+pyotis = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-q"
+
+[tool.coverage.run]
+source = ["pyotis"]
+omit = ["*/postproc.py"]

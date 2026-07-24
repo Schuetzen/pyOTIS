@@ -1,0 +1,26 @@
+# PyOTIS spec-driven configuration — Uvas Creek chloride tracer (App 1)
+# Equivalent to examples/app1/*.inp but file-free.
+# Run with:  pyotis.simulate("examples/yaml/uvas_creek_chloride.yaml")
+solver: cn
+reactions: none
+title: "Uvas Creek Chloride (YAML)"
+prtopt: 2
+qstart: 0.0125       # upstream discharge [m3/s]
+tstart: 8.25         # [h]
+tfinal: 24.0         # [h]
+tstep: 0.05          # [h]
+pstep: 0.10          # [h]
+xstart: 0.0
+dsbound: 0.0
+ibound: 1            # step upstream boundary
+reaches:
+  - {nseg: 38,  length: 38.0,  disp: 0.12, area: 0.30, area2: 0.05, alpha: 0.0,     clatin: 3.7}
+  - {nseg: 67,  length: 67.0,  disp: 0.15, area: 0.42, area2: 0.05, alpha: 0.0,     clatin: 3.7}
+  - {nseg: 176, length: 176.0, disp: 0.24, area: 0.36, area2: 0.36, alpha: 3.0e-5, qlatin: 4.545e-6, clatin: 3.7}
+  - {nseg: 152, length: 152.0, disp: 0.31, area: 0.41, area2: 0.41, alpha: 1.0e-5, qlatin: 1.974e-6, clatin: 3.7}
+  - {nseg: 236, length: 236.0, disp: 0.40, area: 0.52, area2: 1.56, alpha: 4.5e-5, qlatin: 2.151e-6, clatin: 3.7}
+print_locations: [38.0, 105.0, 281.0, 433.0, 619.0]
+boundary:
+  - [8.25, 3.7]
+  - [8.40, 11.4]
+  - [11.4, 3.7]

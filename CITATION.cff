@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use PyOTIS in your research, please cite both the software and the accompanying paper."
+title: "PyOTIS: A modular Python framework for one-dimensional stream solute transport with transient storage"
+version: 2.0.0
+date-released: 2026-07-17
+license: MIT
+authors:
+  - family-names: Ying
+    given-names: Xuchen
+  - family-names: Wang
+    given-names: Binbin
+    orcid: "https://orcid.org/0000-0003-3799-2042"
+type: software
+repository-code: "https://github.com/Schuetzen/pyOTIS"
+keywords:
+  - solute transport
+  - transient storage
+  - OTIS
+  - stream tracer
+  - water quality
+references:
+  - type: report
+    authors:
+      - family-names: Runkel
+        given-names: Robert L.
+    title: "One-dimensional transport with inflow and storage (OTIS): A solute transport model for streams and rivers"
+    year: 1998
+    institution:
+      name: "U.S. Geological Survey"
+    number: "Water-Resources Investigations Report 98-4018"
