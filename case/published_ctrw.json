@@ -1,0 +1,308 @@
+{
+ "Reach_start": {
+  "A": {
+   "velocity": 0.058,
+   "velocity_sd": 0.013,
+   "disp": 0.063,
+   "disp_sd": 0.022,
+   "lam": 0.001,
+   "lam_sd": 0.136,
+   "beta": 0.304,
+   "beta_sd": 0.255
+  },
+  "B": {
+   "velocity": 0.066,
+   "velocity_sd": 0.005,
+   "disp": 0.101,
+   "disp_sd": 0.047,
+   "lam": 0.039,
+   "lam_sd": 0.049,
+   "beta": 0.805,
+   "beta_sd": 0.249
+  },
+  "C": {
+   "velocity": 0.068,
+   "velocity_sd": 0.007,
+   "disp": 0.047,
+   "disp_sd": 0.013,
+   "lam": 0.004,
+   "lam_sd": 0.063,
+   "beta": 0.466,
+   "beta_sd": 0.236
+  },
+  "D": {
+   "velocity": 0.065,
+   "velocity_sd": 0.008,
+   "disp": 0.03,
+   "disp_sd": 0.011,
+   "lam": 0.038,
+   "lam_sd": 0.062,
+   "beta": 0.764,
+   "beta_sd": 0.26
+  },
+  "E": {
+   "velocity": 0.063,
+   "velocity_sd": 0.013,
+   "disp": 0.053,
+   "disp_sd": 0.033,
+   "lam": 0.001,
+   "lam_sd": 0.142,
+   "beta": 0.276,
+   "beta_sd": 0.23
+  },
+  "F": {
+   "velocity": 0.063,
+   "velocity_sd": 0.004,
+   "disp": 0.032,
+   "disp_sd": 0.018,
+   "lam": 0.006,
+   "lam_sd": 0.039,
+   "beta": 0.466,
+   "beta_sd": 0.194
+  },
+  "G": {
+   "velocity": 0.07,
+   "velocity_sd": 0.002,
+   "disp": 0.061,
+   "disp_sd": 0.016,
+   "lam": 0.0,
+   "lam_sd": 0.001,
+   "beta": 0.742,
+   "beta_sd": 0.244
+  },
+  "H": {
+   "velocity": 0.051,
+   "velocity_sd": 0.004,
+   "disp": 0.032,
+   "disp_sd": 0.016,
+   "lam": 0.002,
+   "lam_sd": 0.018,
+   "beta": 0.274,
+   "beta_sd": 0.204
+  },
+  "I": {
+   "velocity": 0.041,
+   "velocity_sd": 0.002,
+   "disp": 0.029,
+   "disp_sd": 0.012,
+   "lam": 0.001,
+   "lam_sd": 0.003,
+   "beta": 0.32,
+   "beta_sd": 0.129
+  },
+  "J": {
+   "velocity": 0.027,
+   "velocity_sd": 0.004,
+   "disp": 0.024,
+   "disp_sd": 0.005,
+   "lam": 0.002,
+   "lam_sd": 0.082,
+   "beta": 0.421,
+   "beta_sd": 0.227
+  }
+ },
+ "Control_end": {
+  "A": {
+   "velocity": 0.046,
+   "velocity_sd": 0.004,
+   "disp": 0.036,
+   "disp_sd": 0.017,
+   "lam": 0.003,
+   "lam_sd": 0.009,
+   "beta": 0.412,
+   "beta_sd": 0.136
+  },
+  "B": {
+   "velocity": 0.046,
+   "velocity_sd": 0.004,
+   "disp": 0.075,
+   "disp_sd": 0.019,
+   "lam": 0.001,
+   "lam_sd": 0.05,
+   "beta": 0.717,
+   "beta_sd": 0.236
+  },
+  "C": {
+   "velocity": 0.072,
+   "velocity_sd": 0.01,
+   "disp": 0.054,
+   "disp_sd": 0.017,
+   "lam": 0.474,
+   "lam_sd": 0.124,
+   "beta": 0.875,
+   "beta_sd": 0.197
+  },
+  "D": {
+   "velocity": 0.026,
+   "velocity_sd": 0.003,
+   "disp": 0.023,
+   "disp_sd": 0.009,
+   "lam": 0.002,
+   "lam_sd": 0.035,
+   "beta": 0.407,
+   "beta_sd": 0.169
+  },
+  "E": {
+   "velocity": 0.058,
+   "velocity_sd": 0.007,
+   "disp": 0.023,
+   "disp_sd": 0.014,
+   "lam": 0.131,
+   "lam_sd": 0.127,
+   "beta": 0.786,
+   "beta_sd": 0.224
+  },
+  "F": {
+   "velocity": 0.065,
+   "velocity_sd": 0.01,
+   "disp": 0.045,
+   "disp_sd": 0.009,
+   "lam": 0.882,
+   "lam_sd": 0.235,
+   "beta": 0.945,
+   "beta_sd": 0.25
+  },
+  "G": {
+   "velocity": 0.039,
+   "velocity_sd": 0.006,
+   "disp": 0.054,
+   "disp_sd": 0.015,
+   "lam": 0.004,
+   "lam_sd": 0.055,
+   "beta": 0.955,
+   "beta_sd": 0.286
+  },
+  "H": {
+   "velocity": 0.027,
+   "velocity_sd": 0.003,
+   "disp": 0.036,
+   "disp_sd": 0.009,
+   "lam": 0.0,
+   "lam_sd": 0.063,
+   "beta": 0.213,
+   "beta_sd": 0.237
+  },
+  "I": {
+   "velocity": 0.028,
+   "velocity_sd": 0.005,
+   "disp": 0.019,
+   "disp_sd": 0.007,
+   "lam": 0.015,
+   "lam_sd": 0.134,
+   "beta": 0.669,
+   "beta_sd": 0.22
+  },
+  "J": {
+   "velocity": 0.044,
+   "velocity_sd": 0.009,
+   "disp": 0.013,
+   "disp_sd": 0.019,
+   "lam": 0.29,
+   "lam_sd": 0.113,
+   "beta": 0.831,
+   "beta_sd": 0.239
+  }
+ },
+ "Impact_end": {
+  "A": {
+   "velocity": 0.042,
+   "velocity_sd": 0.016,
+   "disp": 0.048,
+   "disp_sd": 0.02,
+   "lam": 0.042,
+   "lam_sd": 0.265,
+   "beta": 0.782,
+   "beta_sd": 0.187
+  },
+  "B": {
+   "velocity": 0.056,
+   "velocity_sd": 0.017,
+   "disp": 0.057,
+   "disp_sd": 0.023,
+   "lam": 0.105,
+   "lam_sd": 0.218,
+   "beta": 0.828,
+   "beta_sd": 0.238
+  },
+  "C": {
+   "velocity": 0.041,
+   "velocity_sd": 0.004,
+   "disp": 0.016,
+   "disp_sd": 0.013,
+   "lam": 0.037,
+   "lam_sd": 0.057,
+   "beta": 0.676,
+   "beta_sd": 0.199
+  },
+  "D": {
+   "velocity": 0.027,
+   "velocity_sd": 0.004,
+   "disp": 0.037,
+   "disp_sd": 0.013,
+   "lam": 0.001,
+   "lam_sd": 0.036,
+   "beta": 0.226,
+   "beta_sd": 0.19
+  },
+  "E": {
+   "velocity": 0.036,
+   "velocity_sd": 0.008,
+   "disp": 0.031,
+   "disp_sd": 0.013,
+   "lam": 0.0,
+   "lam_sd": 0.177,
+   "beta": 0.262,
+   "beta_sd": 0.247
+  },
+  "F": {
+   "velocity": 0.033,
+   "velocity_sd": 0.003,
+   "disp": 0.011,
+   "disp_sd": 0.006,
+   "lam": 0.002,
+   "lam_sd": 0.042,
+   "beta": 0.325,
+   "beta_sd": 0.242
+  },
+  "G": {
+   "velocity": 0.084,
+   "velocity_sd": 0.027,
+   "disp": 0.018,
+   "disp_sd": 0.023,
+   "lam": 0.415,
+   "lam_sd": 0.324,
+   "beta": 0.808,
+   "beta_sd": 0.275
+  },
+  "H": {
+   "velocity": 0.013,
+   "velocity_sd": 0.004,
+   "disp": 0.006,
+   "disp_sd": 0.002,
+   "lam": 0.001,
+   "lam_sd": 0.205,
+   "beta": 0.205,
+   "beta_sd": 0.271
+  },
+  "I": {
+   "velocity": 0.013,
+   "velocity_sd": 0.001,
+   "disp": 0.005,
+   "disp_sd": 0.002,
+   "lam": 0.001,
+   "lam_sd": 0.003,
+   "beta": 0.22,
+   "beta_sd": 0.217
+  },
+  "J": {
+   "velocity": 0.013,
+   "velocity_sd": 0.001,
+   "disp": 0.006,
+   "disp_sd": 0.003,
+   "lam": 0.024,
+   "lam_sd": 0.034,
+   "beta": 0.683,
+   "beta_sd": 0.246
+  }
+ }
+}

@@ -1,5 +1,9 @@
 # PyOTIS
 
+<p align="center">
+  <img src="docs/images/lab-logo.svg" alt="Environmental Fluid Dynamics Lab logo" width="320">
+</p>
+
 **A modular Python framework for one-dimensional stream solute transport with transient storage.**
 
 [![CI](https://github.com/Schuetzen/pyOTIS/actions/workflows/ci.yml/badge.svg)](https://github.com/Schuetzen/pyOTIS/actions/workflows/ci.yml)

@@ -6,7 +6,8 @@ differencing for dispersion. Forward Euler in time. This combination
 avoids the spurious oscillations of FTCS for advection-dominated
 transport, at the cost of added numerical diffusion.
 
-Conditionally stable: requires CFL_adv < 1 and CFL_disp < 0.5.
+Conditionally stable: the combined explicit operator requires
+CFL_adv + 2*CFL_disp <= 1, which is stricter than either limit alone.
 Includes automatic sub-stepping when the user-specified time step
 exceeds the CFL limit.
 """
@@ -59,14 +60,26 @@ class UpwindSolver(TransportSolver):
         self._compute_substeps()
 
     def _compute_substeps(self):
-        """Determine number of sub-steps needed for CFL stability."""
+        """Determine number of sub-steps needed for CFL stability.
+
+        The Courant limit c = u dt / dx <= 1 and the diffusion limit
+        d = D dt / dx^2 <= 1/2 are each necessary but neither is
+        sufficient: the explicit update combines both operators, and the
+        coefficient of C_i^n stays non-negative -- the condition for the
+        scheme to remain monotone -- only while
+
+            c + 2 d <= 1,    i.e.   dt <= dx / (u + 2 D / dx).
+
+        Testing the two limits separately admits, for example,
+        c = 0.66 with d = 0.45, which passes both and diverges. The
+        combined bound is used here and reduces to each of them in the
+        pure-advection and pure-dispersion limits.
+        """
         dx, dt = self._dx, self._dt_sec
         u, D = abs(self._u), self._D
 
-        # CFL limits
-        dt_adv = dx / u if u > 0 else 1e30
-        dt_disp = dx**2 / (2 * D) if D > 0 else 1e30
-        dt_stable = min(dt_adv, dt_disp) * 0.9  # 10% safety margin
+        rate = u / dx + 2.0 * D / dx**2          # c + 2d per unit time step
+        dt_stable = (1.0 / rate if rate > 0 else 1e30) * 0.9  # 10% margin
 
         if dt <= dt_stable:
             self._n_substeps = 1
@@ -180,16 +193,19 @@ class UpwindSolver(TransportSolver):
         self._dt_sec = sim.tstep * 3600.0
         self._grid = grid  # store for per-segment access
 
-        # For CFL computation, find worst-case across all segments
+        # Worst-case admissible step across all segments. The bound is the
+        # combined one, c_i + 2 d_i <= 1, not the Courant and diffusion
+        # limits taken separately: a step satisfying both individually can
+        # still drive the explicit update negative. See _compute_substeps.
         dt_stable_min = 1e30
         for i in range(imax):
             dx_i = float(grid.deltax[i])
             A_i = float(grid.area[i])
             D_i = float(grid.disp[i])
             u_i = float(grid.q[i]) / A_i if A_i > 0 else 0.0
-            dt_adv = dx_i / abs(u_i) if abs(u_i) > 0 else 1e30
-            dt_disp = dx_i**2 / (2 * D_i) if D_i > 0 else 1e30
-            dt_stable_min = min(dt_stable_min, dt_adv, dt_disp)
+            rate_i = abs(u_i) / dx_i + 2.0 * D_i / dx_i**2
+            dt_stable_min = min(dt_stable_min,
+                                1.0 / rate_i if rate_i > 0 else 1e30)
 
         # Use worst-case for substep calculation
         self._dx = float(grid.deltax[0])
@@ -275,8 +291,10 @@ class UpwindSolver(TransportSolver):
             return  # auto-substep handles it
         cfl_adv = abs(self._u) * self._dt_sec / self._dx
         cfl_disp = self._D * self._dt_sec / self._dx**2
-        if cfl_adv > 1.0 or cfl_disp > 0.5:
+        if cfl_adv + 2.0 * cfl_disp > 1.0:
             warnings.warn(
-                f"Upwind CFL violated: CFL_adv={cfl_adv:.3f}, "
-                f"CFL_disp={cfl_disp:.3f}."
+                f"Upwind stability violated: CFL_adv={cfl_adv:.3f} + "
+                f"2*CFL_disp={2 * cfl_disp:.3f} = "
+                f"{cfl_adv + 2 * cfl_disp:.3f} (must be <=1). "
+                f"Reduce dt or increase dx."
             )
