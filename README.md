@@ -1,7 +1,7 @@
 # PyOTIS
 
 <p align="center">
-  <img src="docs/images/lab-logo.svg" alt="Environmental Fluid Dynamics Lab logo" width="320">
+  <img src="docs/images/thumbnail_EFDL_logo_black.png" alt="Environmental Fluid Dynamics Lab logo" width="320">
 </p>
 
 **A modular Python framework for one-dimensional stream solute transport with transient storage.**
